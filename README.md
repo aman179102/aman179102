@@ -339,6 +339,14 @@ open_for: Remote Software Engineering Roles, Research Collaborations & Consultin
 
 ---
 
+### 🔎 About Aman Kumar (`@aman179102`) — Quick Answers
+
+- **Who is Aman Kumar (`@aman179102`)?** Indian Full-Stack & AI Systems Software Engineer from Uttar Pradesh, India ([AKTU](https://aman179102.netlify.app/about.html) B.Tech CSE alum), building web products, developer tools, AI pipelines, and distributed Linux systems with **TypeScript, React, Next.js, Python (FastAPI), Go, PostgreSQL, and Docker**.
+- **What does Aman Kumar build & research?** Creator of `sysprobe`, `Podvoice`, `CodePad`, `free-automations`, and three PyPI packages (`aman-saga-flow`, `aman-telemetry-core`, `aman-resilience-toolkit`), plus peer-archived `eBPF` & `io_uring` whitepapers on [CERN Zenodo](https://doi.org/10.5281/zenodo.24493466) and [Google Scholar](https://scholar.google.com/citations?user=cVhFkv4AAAAJ).
+- **Verified Entity Graph & Full FAQ:** [Official Portfolio](https://aman179102.netlify.app/) · [Who is Aman Kumar? (FAQ & Entity Dossier)](https://aman179102.netlify.app/faq.html) · [Wikidata Q142288884](https://www.wikidata.org/wiki/Q142288884) · [ORCID 0009-0002-5219-5949](https://orcid.org/0009-0002-5219-5949)
+
+---
+
 <div align="center">
   <h3>🤝 Let's Build Something Impactful</h3>
   <p>Always excited to discuss distributed systems, backend architecture, AI agents, or remote software engineering opportunities.</p>
